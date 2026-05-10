@@ -1,1 +1,16 @@
 target/
+# Compiled class files
+*.class
+*.jar
+*.war
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Build directories
+bin/
+target/
+out/
