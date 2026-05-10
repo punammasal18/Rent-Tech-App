@@ -14,3 +14,4 @@ target/
 bin/
 target/
 out/
+src/main/resources/firebase_private_SDK.json
